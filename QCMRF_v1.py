@@ -1135,7 +1135,7 @@ NEXT: osetljivost marginala na kontekst=0.02836380.
 GLOBALNA PRETRAGA maksimuma nad 15,380,937 legalnih kombinacija. Bez skracene liste kandidata.
 Pretraga zavrsena za 0.4s; posecenih cvorova=24,757,399; izracunatih listova=35.
 Qiskit Aer: zavrsne amplitude se slazu sa kontrakcijom.
-NEXT: 8, 11, 22, 25, 33, 34, 35
+NEXT: 8, x, 22, y, 33, z, 35
 Masa NEXT u naucenoj raspodeli: 1.78868813599e-07. To je izlaz modela, ne empirijski potvrdjena verovatnoca.
 Dijagnostika: najduzi uzastopni niz=3; raspon=27; prethodnih identicnih kombinacija=0.
 
@@ -1181,53 +1181,7 @@ NEXT: osetljivost marginala na kontekst=0.04506601.
 GLOBALNA PRETRAGA maksimuma nad 15,380,937 legalnih kombinacija. Bez skracene liste kandidata.
 Pretraga zavrsena za 0.4s; posecenih cvorova=22,585,263; izracunatih listova=30.
 Qiskit Aer: zavrsne amplitude se slazu sa kontrakcijom.
-NEXT: 3, 10, 18, 21, 22, 23, 35
-Masa NEXT u naucenoj raspodeli: 2.02435689796e-07. To je izlaz modela, ne empirijski potvrdjena verovatnoca.
-Dijagnostika: najduzi uzastopni niz=3; raspon=32; prethodnih identicnih kombinacija=0.
-
-========================================================================
-
-
-
-loto7_4706_k84_loto_2975.csv
-Redova: 2975; SHA256 sadrzaja: 83c607c990cf2f607470e4ce202f0e8f2c973da357ab61ef9cf3b610a892159e
-Prelaza: 2972; trening=2080, validacija=446, test=446.
-Prva tri kola sluze kao kontekst prvog cilja; nijedan kasniji prelaz nije izostavljen.
-  izbor lambda=0.001: epoha 10/80, train NLL pre koraka=16.648751, validacija NLL=16.707970, vreme=4s
-  izbor lambda=0.001: epoha 20/80, train NLL pre koraka=16.550891, validacija NLL=16.639175, vreme=7s
-  izbor lambda=0.001: epoha 30/80, train NLL pre koraka=16.517994, validacija NLL=16.607456, vreme=11s
-  izbor lambda=0.001: epoha 40/80, train NLL pre koraka=16.494016, validacija NLL=16.582472, vreme=15s
-  izbor lambda=0.001: epoha 50/80, train NLL pre koraka=16.479646, validacija NLL=16.597134, vreme=18s
-  izbor lambda=0.001: epoha 60/80, train NLL pre koraka=16.469948, validacija NLL=16.611999, vreme=22s
-  izbor lambda=0.001: epoha 70/80, train NLL pre koraka=16.462175, validacija NLL=16.613632, vreme=25s
-  izbor lambda=0.001: epoha 80/80, train NLL pre koraka=16.456517, validacija NLL=16.621155, vreme=29s
-  izbor lambda=0.01: epoha 10/80, train NLL pre koraka=16.648732, validacija NLL=16.707939, vreme=4s
-  izbor lambda=0.01: epoha 20/80, train NLL pre koraka=16.550881, validacija NLL=16.639131, vreme=7s
-  izbor lambda=0.01: epoha 30/80, train NLL pre koraka=16.517988, validacija NLL=16.607392, vreme=11s
-  izbor lambda=0.01: epoha 40/80, train NLL pre koraka=16.494029, validacija NLL=16.582395, vreme=15s
-  izbor lambda=0.01: epoha 50/80, train NLL pre koraka=16.479672, validacija NLL=16.597020, vreme=18s
-  izbor lambda=0.01: epoha 60/80, train NLL pre koraka=16.469978, validacija NLL=16.611852, vreme=22s
-  izbor lambda=0.01: epoha 70/80, train NLL pre koraka=16.462203, validacija NLL=16.613465, vreme=26s
-  izbor lambda=0.01: epoha 80/80, train NLL pre koraka=16.456539, validacija NLL=16.620948, vreme=29s
-IZBOR VALIDACIJOM: lambda=0.01, epohe=40, validacija NLL=16.582395.
-  ucenje pre testa: epoha 10/40, train NLL pre koraka=16.654720, vreme=4s
-  ucenje pre testa: epoha 20/40, train NLL pre koraka=16.556257, vreme=9s
-  ucenje pre testa: epoha 30/40, train NLL pre koraka=16.524147, vreme=13s
-  ucenje pre testa: epoha 40/40, train NLL pre koraka=16.502715, vreme=17s
-ODVOJEN TEST: srednji NLL cele kombinacije=16.601151.
-Manji NLL znaci vecu masu stvarno izvučenih kombinacija.
-TEST, uklanjanje istorijskog ulaza: NLL=16.575395; razlika neutralno-minus-stvarno=-0.025756.
-PROVERA MODELA: na ovom testu stvarni vremenski kontekst nije poboljsao NLL u odnosu na neutralisan kontekst.
-ZAVRSNO UCENJE: svih 2972 istorijskih prelaza.
-  cela istorija: epoha 10/40, train NLL pre koraka=16.660299, vreme=5s
-  cela istorija: epoha 20/40, train NLL pre koraka=16.563048, vreme=10s
-  cela istorija: epoha 30/40, train NLL pre koraka=16.530647, vreme=15s
-  cela istorija: epoha 40/40, train NLL pre koraka=16.510302, vreme=21s
-NEXT: osetljivost marginala na kontekst=0.04506601.
-GLOBALNA PRETRAGA maksimuma nad 15,380,937 legalnih kombinacija. Bez skracene liste kandidata.
-Pretraga zavrsena za 0.4s; posecenih cvorova=22,585,263; izracunatih listova=30.
-Qiskit Aer: zavrsne amplitude se slazu sa kontrakcijom.
-NEXT: 3, 10, 18, 21, 22, 23, 35
+NEXT: 3, x, 18, y, 22, z, 35
 Masa NEXT u naucenoj raspodeli: 2.02435689796e-07. To je izlaz modela, ne empirijski potvrdjena verovatnoca.
 Dijagnostika: najduzi uzastopni niz=3; raspon=32; prethodnih identicnih kombinacija=0.
 
@@ -1271,23 +1225,24 @@ NEXT: osetljivost marginala na kontekst=0.04377715.
 GLOBALNA PRETRAGA maksimuma nad 15,380,937 legalnih kombinacija. Bez skracene liste kandidata.
 Pretraga zavrsena za 0.3s; posecenih cvorova=19,664,419; izracunatih listova=22.
 Qiskit Aer: zavrsne amplitude se slazu sa kontrakcijom.
-NEXT: 5, 6, 7, 11, 23, 26, 38
+NEXT: 5, x, 7, y, 23, z, 38
 Masa NEXT u naucenoj raspodeli: 3.03969030914e-07. To je izlaz modela, ne empirijski potvrdjena verovatnoca.
 Dijagnostika: najduzi uzastopni niz=3; raspon=33; prethodnih identicnih kombinacija=0.
 
 ========================================================================
 
 
+
 ZAVRSNI IZLAZI
 
 loto7_4706_k84.csv
-  NEXT: 8, 11, 22, 25, 33, 34, 35
+  NEXT: 8, x, 22, y, 33, z, 35
   Odvojen test NLL: 16.576644
 loto7_4706_k84_loto_2975.csv
-  NEXT: 3, 10, 18, 21, 22, 23, 35
+  NEXT: 3, x, 18, y, 22, z, 35
   Odvojen test NLL: 16.601151
 loto7_4706_k84_loto_plus_1731.csv
-  NEXT: 5, 6, 7, 11, 23, 26, 38
+  NEXT: 5, x, 7, y, 23, z, 38
   Odvojen test NLL: 16.635898
 
 Sva tri CSV-a obradjena zasebno. 
